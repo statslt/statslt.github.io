@@ -8,7 +8,7 @@ authors: ["Shi,L.", "Shi, Y.", "Fu, Y.", "Jiang, F.", "Ma, Y."]
 corresponding_author: "Ma, Y."
 ---
   
-*Journal of Informetrics*.
+https://authors.elsevier.com/a/1oHya6EAikD3bB
 
 <!--  
   The “citation” line below will automatically be rendered in small font on the standalone publication page,  
