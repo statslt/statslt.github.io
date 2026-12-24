@@ -19,7 +19,7 @@ My previous research experiences include: (i) Causal Machine Learning: Kernel-as
 
 I am very fortunate and grateful to be advised by my mentors and supervisors and to do research projects with my collaborators!
 
-Beyong studies and research, my hobbies include basketball (huge NBA fan!), billiards, running, tabel tennis (used to have a professional dream), music, etc. 
+Beyong studies and research, my hobbies include basketball (huge NBA fan!), gym, billiards, running, poker, table tennis, music, etc. 
 
 
 
